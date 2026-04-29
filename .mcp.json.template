@@ -1,0 +1,30 @@
+{
+  "_comment": "Rename this file to .mcp.json and fill in your values. Do NOT commit secrets — use environment variable references where possible.",
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_TOKEN}"
+      }
+    },
+    "filesystem": {
+      "_comment": "Local filesystem access — adjust allowed paths",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/path/to/allowed/directory"
+      ]
+    },
+    "postgres": {
+      "_comment": "PostgreSQL access — remove if not needed",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://user:password@localhost/dbname"
+      ]
+    }
+  }
+}

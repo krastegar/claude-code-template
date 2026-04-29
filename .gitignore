@@ -1,0 +1,35 @@
+# Claude Code — never commit these
+.mcp.json
+.claude.json
+
+# Environment
+.env
+.env.*
+*.local
+
+# Secrets
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+dist/
+build/
+
+# Node
+node_modules/
+.npm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/settings.json
+.idea/
+*.swp
